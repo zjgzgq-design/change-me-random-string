@@ -1,0 +1,12 @@
+{
+  "name": "change-me-random-string",
+  "version": "0.1.24",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node test/proto.test.mjs",
+    "dev": "npx wrangler dev",
+    "deploy": "npx wrangler deploy"
+  }
+}
